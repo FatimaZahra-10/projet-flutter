@@ -1,0 +1,67 @@
+{
+  "id": "es",
+  "name": "Español",
+  "flag": "🇪🇸",
+  "lessons": [
+    {
+      "id": "es_lesson_1",
+      "title": "Bases",
+      "order": 1,
+      "questions": [
+        { "type": "qcm", "question": "Conoces a alguien por primera vez. ¿Qué dices?", "options": ["Hola", "Adiós", "Gracias"], "answer": "Hola", "xp": 10 },
+        { "type": "qcm", "question": "Te vas. ¿Qué dices?", "options": ["Hola", "Gracias", "Adiós"], "answer": "Adiós", "xp": 10 },
+        { "type": "qcm", "question": "Después de ayuda, ¿qué dices?", "options": ["Hola", "Gracias", "Buenas noches"], "answer": "Gracias", "xp": 10 },
+        { "type": "qcm", "question": "¿Cuál es un saludo?", "options": ["Hola", "Perdón", "Gracias"], "answer": "Hola", "xp": 10 },
+        { "type": "qcm", "question": "¿Cuál expresa cortesía?", "options": ["Gracias", "Hola", "Adiós"], "answer": "Gracias", "xp": 10 }
+      ]
+    },
+    {
+      "id": "es_lesson_2",
+      "title": "Saludos",
+      "order": 2,
+      "questions": [
+        { "type": "qcm", "question": "Es por la mañana. ¿Qué dices?", "options": ["Buenas noches", "Buenos días", "Buenas tardes"], "answer": "Buenos días", "xp": 15 },
+        { "type": "qcm", "question": "Saludo informal:", "options": ["Hola", "Buenos días", "Buenas tardes"], "answer": "Hola", "xp": 15 },
+        { "type": "qcm", "question": "Llegas por la tarde. ¿Qué dices?", "options": ["Buenos días", "Buenas tardes", "Buenas noches"], "answer": "Buenas tardes", "xp": 15 },
+        { "type": "qcm", "question": "Antes de dormir dices:", "options": ["Buenas noches", "Buenos días", "Hola"], "answer": "Buenas noches", "xp": 15 },
+        { "type": "qcm", "question": "Saludo más formal:", "options": ["Hola", "Buenos días", "Qué tal"], "answer": "Buenos días", "xp": 15 }
+      ]
+    },
+    {
+      "id": "es_lesson_3",
+      "title": "Familia",
+      "order": 3,
+      "questions": [
+        { "type": "qcm", "question": "El hijo de tu tío es tu…", "options": ["Hermano", "Primo", "Sobrino"], "answer": "Primo", "xp": 20 },
+        { "type": "qcm", "question": "La madre de tu madre es tu…", "options": ["Tía", "Abuela", "Prima"], "answer": "Abuela", "xp": 20 },
+        { "type": "qcm", "question": "¿Quién es familia directa?", "options": ["Vecino", "Hermana", "Jefe"], "answer": "Hermana", "xp": 20 },
+        { "type": "qcm", "question": "El padre de tu padre es tu…", "options": ["Tío", "Abuelo", "Primo"], "answer": "Abuelo", "xp": 20 },
+        { "type": "qcm", "question": "¿Quién no es familia?", "options": ["Hermano", "Profesor", "Madre"], "answer": "Profesor", "xp": 20 }
+      ]
+    },
+    {
+      "id": "es_lesson_4",
+      "title": "Números",
+      "order": 4,
+      "questions": [
+        { "type": "qcm", "question": "¿Qué número es uno?", "options": ["1", "2", "3"], "answer": "1", "xp": 10 },
+        { "type": "qcm", "question": "¿Qué viene después de dos?", "options": ["Uno", "Tres", "Cuatro"], "answer": "Tres", "xp": 10 },
+        { "type": "qcm", "question": "¿Cuánto es 2 + 2?", "options": ["3", "4", "5"], "answer": "4", "xp": 15 },
+        { "type": "qcm", "question": "¿Cuál es mayor?", "options": ["2", "5", "3"], "answer": "5", "xp": 15 },
+        { "type": "qcm", "question": "Selecciona el cinco", "options": ["3", "5", "1"], "answer": "5", "xp": 15 }
+      ]
+    },
+    {
+      "id": "es_lesson_5",
+      "title": "Comida y Bebidas",
+      "order": 5,
+      "questions": [
+        { "type": "qcm", "question": "¿Cuál es una bebida?", "options": ["Pan", "Agua", "Manzana"], "answer": "Agua", "xp": 10 },
+        { "type": "qcm", "question": "¿Qué bebes por la mañana?", "options": ["Café", "Arroz", "Pan"], "answer": "Café", "xp": 10 },
+        { "type": "qcm", "question": "¿Cuál es comida?", "options": ["Leche", "Pan", "Té"], "answer": "Pan", "xp": 15 },
+        { "type": "qcm", "question": "¿Cuál es una fruta?", "options": ["Manzana", "Queso", "Pan"], "answer": "Manzana", "xp": 15 },
+        { "type": "qcm", "question": "¿Qué es dulce?", "options": ["Azúcar", "Sal", "Agua"], "answer": "Azúcar", "xp": 15 }
+      ]
+    }
+  ]
+}

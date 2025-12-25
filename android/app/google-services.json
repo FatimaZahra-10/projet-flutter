@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1043971989734",
+    "project_id": "lingua-flow-dceec",
+    "storage_bucket": "lingua-flow-dceec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1043971989734:android:dc42cc27d79e5491a79b27",
+        "android_client_info": {
+          "package_name": "com.example.lingua_flow"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5rOywuzKkvJfosOaenOHS4NnKeTaLibE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

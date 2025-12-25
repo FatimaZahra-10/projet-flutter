@@ -1,0 +1,67 @@
+{
+  "id": "fr",
+  "name": "Français",
+  "flag": "🇫🇷",
+  "lessons": [
+    {
+      "id": "fr_lesson_1",
+      "title": "Bases",
+      "order": 1,
+      "questions": [
+        { "type": "qcm", "question": "Tu rencontres quelqu’un pour la première fois. Que dis-tu ?", "options": ["Bonjour", "Au revoir", "Merci"], "answer": "Bonjour", "xp": 10 },
+        { "type": "qcm", "question": "Tu pars. Que dis-tu ?", "options": ["Bonjour", "Merci", "Au revoir"], "answer": "Au revoir", "xp": 10 },
+        { "type": "qcm", "question": "Quel mot exprime la politesse ?", "options": ["Merci", "Salut", "Bonjour"], "answer": "Merci", "xp": 10 },
+        { "type": "qcm", "question": "Quel mot est une salutation ?", "options": ["Bonjour", "Pardon", "Merci"], "answer": "Bonjour", "xp": 10 },
+        { "type": "qcm", "question": "Après une aide, que dis-tu ?", "options": ["Merci", "Salut", "Bonsoir"], "answer": "Merci", "xp": 10 }
+      ]
+    },
+    {
+      "id": "fr_lesson_2",
+      "title": "Salutations",
+      "order": 2,
+      "questions": [
+        { "type": "qcm", "question": "Il est 8h du matin. Que dis-tu ?", "options": ["Bonsoir", "Bonjour", "Bonne nuit"], "answer": "Bonjour", "xp": 15 },
+        { "type": "qcm", "question": "Quelle salutation est informelle ?", "options": ["Salut", "Bonjour", "Bonsoir"], "answer": "Salut", "xp": 15 },
+        { "type": "qcm", "question": "Il est tard le soir. Que dis-tu ?", "options": ["Bonsoir", "Bonjour", "Salut"], "answer": "Bonsoir", "xp": 15 },
+        { "type": "qcm", "question": "Avant de dormir, tu dis :", "options": ["Bonne nuit", "Bonjour", "Salut"], "answer": "Bonne nuit", "xp": 15 },
+        { "type": "qcm", "question": "Salutation formelle :", "options": ["Salut", "Bonjour", "Coucou"], "answer": "Bonjour", "xp": 15 }
+      ]
+    },
+    {
+      "id": "fr_lesson_3",
+      "title": "Famille",
+      "order": 3,
+      "questions": [
+        { "type": "qcm", "question": "Le fils de ton oncle est ton…", "options": ["Frère", "Cousin", "Neveu"], "answer": "Cousin", "xp": 20 },
+        { "type": "qcm", "question": "La mère de ta mère est ta…", "options": ["Tante", "Grand-mère", "Cousine"], "answer": "Grand-mère", "xp": 20 },
+        { "type": "qcm", "question": "Qui est de ta famille proche ?", "options": ["Voisin", "Sœur", "Patron"], "answer": "Sœur", "xp": 20 },
+        { "type": "qcm", "question": "Le père de ton père est ton…", "options": ["Oncle", "Grand-père", "Cousin"], "answer": "Grand-père", "xp": 20 },
+        { "type": "qcm", "question": "Qui n’est pas famille ?", "options": ["Frère", "Professeur", "Mère"], "answer": "Professeur", "xp": 20 }
+      ]
+    },
+    {
+      "id": "fr_lesson_4",
+      "title": "Nombres",
+      "order": 4,
+      "questions": [
+        { "type": "qcm", "question": "Quel nombre est un ?", "options": ["1", "2", "3"], "answer": "1", "xp": 10 },
+        { "type": "qcm", "question": "Quel nombre vient après deux ?", "options": ["Un", "Trois", "Quatre"], "answer": "Trois", "xp": 10 },
+        { "type": "qcm", "question": "Combien font 2 + 2 ?", "options": ["3", "4", "5"], "answer": "4", "xp": 15 },
+        { "type": "qcm", "question": "Quel est le plus grand ?", "options": ["2", "5", "3"], "answer": "5", "xp": 15 },
+        { "type": "qcm", "question": "Choisis le nombre cinq", "options": ["3", "5", "1"], "answer": "5", "xp": 15 }
+      ]
+    },
+    {
+      "id": "fr_lesson_5",
+      "title": "Nourriture & Boisson",
+      "order": 5,
+      "questions": [
+        { "type": "qcm", "question": "Quelle est une boisson ?", "options": ["Pain", "Eau", "Pomme"], "answer": "Eau", "xp": 10 },
+        { "type": "qcm", "question": "Que bois-tu le matin ?", "options": ["Café", "Riz", "Pain"], "answer": "Café", "xp": 10 },
+        { "type": "qcm", "question": "Quel est un aliment ?", "options": ["Lait", "Pain", "Thé"], "answer": "Pain", "xp": 15 },
+        { "type": "qcm", "question": "Quel est un fruit ?", "options": ["Pomme", "Fromage", "Pain"], "answer": "Pomme", "xp": 15 },
+        { "type": "qcm", "question": "Quel est sucré ?", "options": ["Sucre", "Sel", "Eau"], "answer": "Sucre", "xp": 15 }
+      ]
+    }
+  ]
+}

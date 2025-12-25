@@ -1,0 +1,67 @@
+{
+  "id": "de",
+  "name": "Deutsch",
+  "flag": "🇩🇪",
+  "lessons": [
+    {
+      "id": "de_lesson_1",
+      "title": "Grundlagen",
+      "order": 1,
+      "questions": [
+        { "type": "qcm", "question": "Du triffst jemanden zum ersten Mal. Was sagst du?", "options": ["Hallo", "Tschüss", "Danke"], "answer": "Hallo", "xp": 10 },
+        { "type": "qcm", "question": "Du gehst. Was sagst du?", "options": ["Hallo", "Danke", "Tschüss"], "answer": "Tschüss", "xp": 10 },
+        { "type": "qcm", "question": "Jemand hilft dir. Was sagst du?", "options": ["Hallo", "Danke", "Sorry"], "answer": "Danke", "xp": 10 },
+        { "type": "qcm", "question": "Welche ist eine Begrüßung?", "options": ["Hallo", "Danke", "Sorry"], "answer": "Hallo", "xp": 10 },
+        { "type": "qcm", "question": "Welches Wort zeigt Höflichkeit?", "options": ["Danke", "Hallo", "Tschüss"], "answer": "Danke", "xp": 10 }
+      ]
+    },
+    {
+      "id": "de_lesson_2",
+      "title": "Grüße",
+      "order": 2,
+      "questions": [
+        { "type": "qcm", "question": "Es ist Morgen. Was sagst du?", "options": ["Gute Nacht", "Guten Morgen", "Guten Abend"], "answer": "Guten Morgen", "xp": 15 },
+        { "type": "qcm", "question": "Welche Begrüßung ist informell?", "options": ["Hallo", "Guten Tag", "Guten Abend"], "answer": "Hallo", "xp": 15 },
+        { "type": "qcm", "question": "Am Abend sagst du:", "options": ["Guten Morgen", "Guten Abend", "Hallo"], "answer": "Guten Abend", "xp": 15 },
+        { "type": "qcm", "question": "Vor dem Schlafen sagst du:", "options": ["Gute Nacht", "Guten Morgen", "Hallo"], "answer": "Gute Nacht", "xp": 15 },
+        { "type": "qcm", "question": "Formelle Begrüßung:", "options": ["Hallo", "Guten Tag", "Hi"], "answer": "Guten Tag", "xp": 15 }
+      ]
+    },
+    {
+      "id": "de_lesson_3",
+      "title": "Familie",
+      "order": 3,
+      "questions": [
+        { "type": "qcm", "question": "Der Sohn deines Onkels ist dein…", "options": ["Bruder", "Cousin", "Neffe"], "answer": "Cousin", "xp": 20 },
+        { "type": "qcm", "question": "Die Mutter deiner Mutter ist deine…", "options": ["Tante", "Großmutter", "Cousine"], "answer": "Großmutter", "xp": 20 },
+        { "type": "qcm", "question": "Wer ist direkte Familie?", "options": ["Nachbar", "Schwester", "Chef"], "answer": "Schwester", "xp": 20 },
+        { "type": "qcm", "question": "Der Vater deines Vaters ist dein…", "options": ["Onkel", "Großvater", "Cousin"], "answer": "Großvater", "xp": 20 },
+        { "type": "qcm", "question": "Wer ist keine Familie?", "options": ["Bruder", "Lehrer", "Mutter"], "answer": "Lehrer", "xp": 20 }
+      ]
+    },
+    {
+      "id": "de_lesson_4",
+      "title": "Zahlen",
+      "order": 4,
+      "questions": [
+        { "type": "qcm", "question": "Welche Zahl ist eins?", "options": ["1", "2", "3"], "answer": "1", "xp": 10 },
+        { "type": "qcm", "question": "Was kommt nach zwei?", "options": ["Eins", "Drei", "Vier"], "answer": "Drei", "xp": 10 },
+        { "type": "qcm", "question": "Wie viel ist 2 + 2?", "options": ["3", "4", "5"], "answer": "4", "xp": 15 },
+        { "type": "qcm", "question": "Welche Zahl ist größer?", "options": ["2", "5", "3"], "answer": "5", "xp": 15 },
+        { "type": "qcm", "question": "Wähle die Zahl fünf", "options": ["3", "5", "1"], "answer": "5", "xp": 15 }
+      ]
+    },
+    {
+      "id": "de_lesson_5",
+      "title": "Essen & Trinken",
+      "order": 5,
+      "questions": [
+        { "type": "qcm", "question": "Was ist ein Getränk?", "options": ["Brot", "Wasser", "Apfel"], "answer": "Wasser", "xp": 10 },
+        { "type": "qcm", "question": "Was trinkst du am Morgen?", "options": ["Kaffee", "Reis", "Brot"], "answer": "Kaffee", "xp": 10 },
+        { "type": "qcm", "question": "Was ist Essen?", "options": ["Milch", "Brot", "Tee"], "answer": "Brot", "xp": 15 },
+        { "type": "qcm", "question": "Was ist eine Frucht?", "options": ["Apfel", "Käse", "Brot"], "answer": "Apfel", "xp": 15 },
+        { "type": "qcm", "question": "Was ist süß?", "options": ["Zucker", "Salz", "Wasser"], "answer": "Zucker", "xp": 15 }
+      ]
+    }
+  ]
+}

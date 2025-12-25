@@ -1,0 +1,67 @@
+{
+  "id": "en",
+  "name": "English",
+  "flag": "🇬🇧",
+  "lessons": [
+    {
+      "id": "en_lesson_1",
+      "title": "Basics",
+      "order": 1,
+      "questions": [
+        { "type": "qcm", "question": "You meet someone for the first time. What do you say?", "options": ["Hello", "Goodbye", "Thank you"], "answer": "Hello", "xp": 10 },
+        { "type": "qcm", "question": "You leave a place. What do you say?", "options": ["Hello", "Thank you", "Goodbye"], "answer": "Goodbye", "xp": 10 },
+        { "type": "qcm", "question": "Someone helps you. What do you say?", "options": ["Sorry", "Thank you", "Hello"], "answer": "Thank you", "xp": 10 },
+        { "type": "qcm", "question": "Which word is a greeting?", "options": ["Hello", "Sorry", "Thanks"], "answer": "Hello", "xp": 10 },
+        { "type": "qcm", "question": "Which word shows politeness?", "options": ["Thank you", "Hello", "Goodbye"], "answer": "Thank you", "xp": 10 }
+      ]
+    },
+    {
+      "id": "en_lesson_2",
+      "title": "Greetings",
+      "order": 2,
+      "questions": [
+        { "type": "qcm", "question": "It is morning. What do you say?", "options": ["Good night", "Good morning", "Good evening"], "answer": "Good morning", "xp": 15 },
+        { "type": "qcm", "question": "Which greeting is informal?", "options": ["Hello", "Good afternoon", "Good evening"], "answer": "Hello", "xp": 15 },
+        { "type": "qcm", "question": "You arrive in the afternoon. What do you say?", "options": ["Good morning", "Good afternoon", "Good night"], "answer": "Good afternoon", "xp": 15 },
+        { "type": "qcm", "question": "Before sleeping, you say:", "options": ["Good night", "Good morning", "Hello"], "answer": "Good night", "xp": 15 },
+        { "type": "qcm", "question": "Which greeting is formal?", "options": ["Hello", "Good morning", "Hey"], "answer": "Good morning", "xp": 15 }
+      ]
+    },
+    {
+      "id": "en_lesson_3",
+      "title": "Family",
+      "order": 3,
+      "questions": [
+        { "type": "qcm", "question": "Your uncle’s son is your…", "options": ["Brother", "Cousin", "Nephew"], "answer": "Cousin", "xp": 20 },
+        { "type": "qcm", "question": "Your mother’s mother is your…", "options": ["Aunt", "Grandmother", "Cousin"], "answer": "Grandmother", "xp": 20 },
+        { "type": "qcm", "question": "Who is direct family?", "options": ["Neighbor", "Sister", "Boss"], "answer": "Sister", "xp": 20 },
+        { "type": "qcm", "question": "Your father’s father is your…", "options": ["Uncle", "Grandfather", "Cousin"], "answer": "Grandfather", "xp": 20 },
+        { "type": "qcm", "question": "Who is NOT family?", "options": ["Brother", "Teacher", "Mother"], "answer": "Teacher", "xp": 20 }
+      ]
+    },
+    {
+      "id": "en_lesson_4",
+      "title": "Numbers",
+      "order": 4,
+      "questions": [
+        { "type": "qcm", "question": "Which number is one?", "options": ["1", "2", "3"], "answer": "1", "xp": 10 },
+        { "type": "qcm", "question": "What comes after two?", "options": ["One", "Three", "Four"], "answer": "Three", "xp": 10 },
+        { "type": "qcm", "question": "How many is 2 + 2?", "options": ["3", "4", "5"], "answer": "4", "xp": 15 },
+        { "type": "qcm", "question": "Which is bigger?", "options": ["2", "5", "3"], "answer": "5", "xp": 15 },
+        { "type": "qcm", "question": "Select number five", "options": ["3", "5", "1"], "answer": "5", "xp": 15 }
+      ]
+    },
+    {
+      "id": "en_lesson_5",
+      "title": "Food & Drinks",
+      "order": 5,
+      "questions": [
+        { "type": "qcm", "question": "Which one is a drink?", "options": ["Bread", "Water", "Apple"], "answer": "Water", "xp": 10 },
+        { "type": "qcm", "question": "What do you drink in the morning?", "options": ["Coffee", "Rice", "Bread"], "answer": "Coffee", "xp": 10 },
+        { "type": "qcm", "question": "Which one is food?", "options": ["Milk", "Bread", "Tea"], "answer": "Bread", "xp": 15 },
+        { "type": "qcm", "question": "Which is a fruit?", "options": ["Apple", "Cheese", "Bread"], "answer": "Apple", "xp": 15 },
+        { "type": "qcm", "question": "Which one is sweet?", "options": ["Sugar", "Salt", "Water"], "answer": "Sugar", "xp": 15 }
+      ]
+    }
+  ]
+}

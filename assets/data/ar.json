@@ -1,0 +1,67 @@
+{
+  "id": "ar",
+  "name": "العربية",
+  "flag": "🇸🇦",
+  "lessons": [
+    {
+      "id": "ar_lesson_1",
+      "title": "الأساسيات",
+      "order": 1,
+      "questions": [
+        { "type": "qcm", "question": "تلتقي شخصًا لأول مرة، ماذا تقول؟", "options": ["مرحبا", "وداعا", "شكرا"], "answer": "مرحبا", "xp": 10 },
+        { "type": "qcm", "question": "تغادر المكان، ماذا تقول؟", "options": ["مرحبا", "شكرا", "وداعا"], "answer": "وداعا", "xp": 10 },
+        { "type": "qcm", "question": "كلمة تعبر عن الشكر:", "options": ["شكرا", "مرحبا", "وداعا"], "answer": "شكرا", "xp": 10 },
+        { "type": "qcm", "question": "أي كلمة تحية؟", "options": ["مرحبا", "آسف", "شكرا"], "answer": "مرحبا", "xp": 10 },
+        { "type": "qcm", "question": "بعد المساعدة ماذا تقول؟", "options": ["شكرا", "مرحبا", "مساء الخير"], "answer": "شكرا", "xp": 10 }
+      ]
+    },
+    {
+      "id": "ar_lesson_2",
+      "title": "التحيات",
+      "order": 2,
+      "questions": [
+        { "type": "qcm", "question": "في الصباح ماذا تقول؟", "options": ["مساء الخير", "صباح الخير", "تصبح على خير"], "answer": "صباح الخير", "xp": 15 },
+        { "type": "qcm", "question": "تحية غير رسمية:", "options": ["مرحبا", "صباح الخير", "مساء الخير"], "answer": "مرحبا", "xp": 15 },
+        { "type": "qcm", "question": "في المساء ماذا تقول؟", "options": ["صباح الخير", "مساء الخير", "مرحبا"], "answer": "مساء الخير", "xp": 15 },
+        { "type": "qcm", "question": "قبل النوم تقول:", "options": ["تصبح على خير", "صباح الخير", "مرحبا"], "answer": "تصبح على خير", "xp": 15 },
+        { "type": "qcm", "question": "تحية أكثر رسمية:", "options": ["مرحبا", "صباح الخير", "أهلا"], "answer": "صباح الخير", "xp": 15 }
+      ]
+    },
+    {
+      "id": "ar_lesson_3",
+      "title": "العائلة",
+      "order": 3,
+      "questions": [
+        { "type": "qcm", "question": "ابن عمك هو:", "options": ["أخ", "ابن عم", "خال"], "answer": "ابن عم", "xp": 20 },
+        { "type": "qcm", "question": "أم أمك هي:", "options": ["عمة", "جدة", "خالة"], "answer": "جدة", "xp": 20 },
+        { "type": "qcm", "question": "من العائلة المباشرة؟", "options": ["جارك", "أختك", "مديرك"], "answer": "أختك", "xp": 20 },
+        { "type": "qcm", "question": "أبو أبيك هو:", "options": ["عم", "جد", "خال"], "answer": "جد", "xp": 20 },
+        { "type": "qcm", "question": "من ليس من العائلة؟", "options": ["أخوك", "أمك", "أستاذك"], "answer": "أستاذك", "xp": 20 }
+      ]
+    },
+    {
+      "id": "ar_lesson_4",
+      "title": "الأرقام",
+      "order": 4,
+      "questions": [
+        { "type": "qcm", "question": "ما هو الرقم واحد؟", "options": ["1", "2", "3"], "answer": "1", "xp": 10 },
+        { "type": "qcm", "question": "ما الرقم بعد اثنين؟", "options": ["واحد", "ثلاثة", "أربعة"], "answer": "ثلاثة", "xp": 10 },
+        { "type": "qcm", "question": "كم يساوي 2 + 2؟", "options": ["3", "4", "5"], "answer": "4", "xp": 15 },
+        { "type": "qcm", "question": "ما الرقم الأكبر؟", "options": ["2", "5", "3"], "answer": "5", "xp": 15 },
+        { "type": "qcm", "question": "اختر الرقم خمسة", "options": ["3", "5", "1"], "answer": "5", "xp": 15 }
+      ]
+    },
+    {
+      "id": "ar_lesson_5",
+      "title": "الطعام و الشراب",
+      "order": 5,
+      "questions": [
+        { "type": "qcm", "question": "ما هي مشروب؟", "options": ["خبز", "ماء", "تفاح"], "answer": "ماء", "xp": 10 },
+        { "type": "qcm", "question": "ماذا تشرب في الصباح؟", "options": ["قهوة", "أرز", "خبز"], "answer": "قهوة", "xp": 10 },
+        { "type": "qcm", "question": "ما هو طعام؟", "options": ["حليب", "خبز", "شاي"], "answer": "خبز", "xp": 15 },
+        { "type": "qcm", "question": "ما هي فاكهة؟", "options": ["تفاح", "جبن", "خبز"], "answer": "تفاح", "xp": 15 },
+        { "type": "qcm", "question": "ما هو حلو؟", "options": ["سكر", "ملح", "ماء"], "answer": "سكر", "xp": 15 }
+      ]
+    }
+  ]
+}

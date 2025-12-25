@@ -1,0 +1,67 @@
+{
+  "id": "it",
+  "name": "Italiano",
+  "flag": "🇮🇹",
+  "lessons": [
+    {
+      "id": "it_lesson_1",
+      "title": "Basi",
+      "order": 1,
+      "questions": [
+        { "type": "qcm", "question": "Incontri qualcuno per la prima volta. Cosa dici?", "options": ["Ciao", "Arrivederci", "Grazie"], "answer": "Ciao", "xp": 10 },
+        { "type": "qcm", "question": "Te ne vai. Cosa dici?", "options": ["Ciao", "Grazie", "Arrivederci"], "answer": "Arrivederci", "xp": 10 },
+        { "type": "qcm", "question": "Quale parola esprime cortesia?", "options": ["Grazie", "Ciao", "Arrivederci"], "answer": "Grazie", "xp": 10 },
+        { "type": "qcm", "question": "Quale è un saluto?", "options": ["Ciao", "Scusa", "Grazie"], "answer": "Ciao", "xp": 10 },
+        { "type": "qcm", "question": "Dopo un aiuto, cosa dici?", "options": ["Grazie", "Ciao", "Buonasera"], "answer": "Grazie", "xp": 10 }
+      ]
+    },
+    {
+      "id": "it_lesson_2",
+      "title": "Saluti",
+      "order": 2,
+      "questions": [
+        { "type": "qcm", "question": "È mattina. Cosa dici?", "options": ["Buonasera", "Buongiorno", "Buonanotte"], "answer": "Buongiorno", "xp": 15 },
+        { "type": "qcm", "question": "Saluto informale:", "options": ["Ciao", "Buongiorno", "Buonasera"], "answer": "Ciao", "xp": 15 },
+        { "type": "qcm", "question": "Arrivi la sera. Cosa dici?", "options": ["Buongiorno", "Buonasera", "Buonanotte"], "answer": "Buonasera", "xp": 15 },
+        { "type": "qcm", "question": "Prima di dormire dici:", "options": ["Buonanotte", "Buongiorno", "Ciao"], "answer": "Buonanotte", "xp": 15 },
+        { "type": "qcm", "question": "Saluto più formale:", "options": ["Ciao", "Buongiorno", "Ehi"], "answer": "Buongiorno", "xp": 15 }
+      ]
+    },
+    {
+      "id": "it_lesson_3",
+      "title": "Famiglia",
+      "order": 3,
+      "questions": [
+        { "type": "qcm", "question": "Il figlio di tuo zio è tuo…", "options": ["Fratello", "Cugino", "Nipote"], "answer": "Cugino", "xp": 20 },
+        { "type": "qcm", "question": "La madre di tua madre è tua…", "options": ["Zia", "Nonna", "Cugina"], "answer": "Nonna", "xp": 20 },
+        { "type": "qcm", "question": "Chi è famiglia diretta?", "options": ["Vicino", "Sorella", "Capo"], "answer": "Sorella", "xp": 20 },
+        { "type": "qcm", "question": "Il padre di tuo padre è tuo…", "options": ["Zio", "Nonno", "Cugino"], "answer": "Nonno", "xp": 20 },
+        { "type": "qcm", "question": "Chi non è famiglia?", "options": ["Madre", "Fratello", "Insegnante"], "answer": "Insegnante", "xp": 20 }
+      ]
+    },
+    {
+      "id": "it_lesson_4",
+      "title": "Numeri",
+      "order": 4,
+      "questions": [
+        { "type": "qcm", "question": "Quale numero è uno?", "options": ["1", "2", "3"], "answer": "1", "xp": 10 },
+        { "type": "qcm", "question": "Cosa viene dopo due?", "options": ["Uno", "Tre", "Quattro"], "answer": "Tre", "xp": 10 },
+        { "type": "qcm", "question": "Quanto fa 2 + 2?", "options": ["3", "4", "5"], "answer": "4", "xp": 15 },
+        { "type": "qcm", "question": "Qual è più grande?", "options": ["2", "5", "3"], "answer": "5", "xp": 15 },
+        { "type": "qcm", "question": "Seleziona il numero cinque", "options": ["3", "5", "1"], "answer": "5", "xp": 15 }
+      ]
+    },
+    {
+      "id": "it_lesson_5",
+      "title": "Cibo e Bevande",
+      "order": 5,
+      "questions": [
+        { "type": "qcm", "question": "Quale è una bevanda?", "options": ["Pane", "Acqua", "Mela"], "answer": "Acqua", "xp": 10 },
+        { "type": "qcm", "question": "Cosa bevi al mattino?", "options": ["Caffè", "Riso", "Pane"], "answer": "Caffè", "xp": 10 },
+        { "type": "qcm", "question": "Quale è un cibo?", "options": ["Latte", "Pane", "Tè"], "answer": "Pane", "xp": 15 },
+        { "type": "qcm", "question": "Quale è un frutto?", "options": ["Mela", "Formaggio", "Pane"], "answer": "Mela", "xp": 15 },
+        { "type": "qcm", "question": "Cosa è dolce?", "options": ["Zucchero", "Sale", "Acqua"], "answer": "Zucchero", "xp": 15 }
+      ]
+    }
+  ]
+}
